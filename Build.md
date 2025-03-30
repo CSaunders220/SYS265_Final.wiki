@@ -1,6 +1,8 @@
-# Configuring Firewall
+# Build Documentation
 
-## Setting up the firewall
+## Initial Routing
+
+### Setting up the firewall
 1. Add another network adapter to firewall.
 2. Assign the LAN to the new adapter.
 3. Power on the firewall
@@ -22,5 +24,8 @@
 8. Log into pfsense using `admin` as user and `pfsense` as password
 9. Select Next
 10. In General Information change the hostname to fw-caw and use 8.8.8.8 as primary dns. Select Next
+
+### Networking Docker Machine
+
 
 
