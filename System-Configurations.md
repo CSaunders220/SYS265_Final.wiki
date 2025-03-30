@@ -47,6 +47,7 @@
 * Added both Domain Controllers to server manager
 * Added both DHCP servers to Server Manager
 * Domain Joined
+* Installed remote management tools for AD-DS, DNS, File Services
 
 # MGMT2
 * Connected to LAN
