@@ -18,6 +18,7 @@
 * LAN IP: 172.16.1.2
 * WAN IP: 10.0.17.75
 
+
 # DHCP1
 * Connected to LAN
 * IP: 172.16.1.10
