@@ -3,6 +3,8 @@
 * Hostname: dc1-caw.caw.local
 
 # DC2
+* IP: 172.16.1.13
+* Hostname: dc2-caw.caw.local
 
 # FW1
 
