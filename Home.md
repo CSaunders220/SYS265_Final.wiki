@@ -1,4 +1,34 @@
-# Welcome to the SYS265_Final wiki!
+# Welcome to Group CTL+ALT+WIN's SYS265 Final Project!
 ***
+
+
+# Milestone Testing Videos
+
+Below are the links to all three milestone testing videos. These videos aim to show proof of the configurations made during each phase of the project outlined through the milestones. 
+
+Link 1
+Link 2
+Link 3
+
+# RVTM
+
+Requirement | Description | Test
+|--|--|--|
+Redundant AD infrastructure|Create a redundant, 2 controller Active Directory that can support DNS and Logins when one of the two are offline|
+DHCP|Provide redundant DHCP services throughout the entire LAN|
+Ansible Interactive|Be able to use MGMT2 as an Ansible controller that can run commands on all machines except W1 and W2|
+Util and Ansible Deploy|Be able to deploy an application that has not been covered in class to Util using an Ansible playbook|
+AD Infrastructure|All Windows machines and one Linux machine are domain joined|
+Group Sudo|Create a security group called LinuxAdmins and all users should be able to use sudo|
+Docker Wiki|Install docker and a wiki on docker|
+GPO Wallpaper|Create a Domain Group Policy that applies corporate wallpaper to W1 + W2 + MGMT1|
+Remote Group Policy|Create a Domain Group Policy that allows W1 + W2 to remote desktop between one another|
+Profiles and Shares on DFS|Create a Domain group policy that moves W1 and W2 user profiles and home directories to a DFS share.|
+Ansible and APT|Use Ansible to install an apt-package|
+Ansible and YUM|Use Ansible to install a yum package|
+Linux Local|Use Ansible to add a new Linux local user can be an SSH user or one with a password.|
+Domain User|Use Ansible to add a new Windows domain user.|
+
+# Network Diagram
 
 
