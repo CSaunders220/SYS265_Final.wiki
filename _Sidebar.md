@@ -2,7 +2,7 @@
 
 # Milestone Submissions
 
-* Milestone 1
+* [Milestone 1](https://github.com/CSaunders220/SYS265_Final/wiki/Milestone-1-Submission)
 * Milestone 2
 * Milestone 3
 
