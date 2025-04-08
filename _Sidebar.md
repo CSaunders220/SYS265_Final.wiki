@@ -7,9 +7,9 @@
 * DHCP2
 * [DC1](https://github.com/CSaunders220/SYS265_Final/wiki/DC1)
 * [DC2](https://github.com/CSaunders220/SYS265_Final/wiki/DC2)
-* MGMT1
-* W1,W2
-* MGMT2
+* [MGMT1](https://github.com/CSaunders220/SYS265_Final/wiki/MGMT1)
+* [W1](https://github.com/CSaunders220/SYS265_Final/wiki/DC1/W1),[W2](https://github.com/CSaunders220/SYS265_Final/wiki/W2)
+* [MGMT2](https://github.com/CSaunders220/SYS265_Final/wiki/MGMT2)
 * DFS1
 * DFS2
 * Util
