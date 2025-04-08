@@ -6,9 +6,9 @@
 
 Below are the links to all three milestone testing videos. These videos aim to show proof of the configurations made during each phase of the project outlined through the milestones. 
 
-Link 1
-Link 2
-Link 3
+* Link 1
+* Link 2
+* Link 3
 
 # RVTM
 
