@@ -4,7 +4,7 @@
 
 * [Milestone 1](https://github.com/CSaunders220/SYS265_Final/wiki/Milestone-1-Submission)
 * [Milestone 2](https://github.com/CSaunders220/SYS265_Final/wiki/Milestone-2-Submission)
-* Milestone 3
+* [Milestone 3](https://github.com/CSaunders220/SYS265_Final/wiki/Milestone-3-Submission)
 
 # Build Documentations
 * [FW](https://github.com/CSaunders220/SYS265_Final/wiki/FW)
