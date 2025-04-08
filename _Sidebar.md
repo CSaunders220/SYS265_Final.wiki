@@ -22,7 +22,7 @@
 * [Util](https://github.com/CSaunders220/SYS265_Final/wiki/Util)
 
 # Testing
-* Test 1
+* [Test 1](https://github.com/CSaunders220/SYS265_Final/wiki/Test-1)
 * Test 2
 * Test 3
 * Test 4
