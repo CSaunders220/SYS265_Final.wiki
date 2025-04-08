@@ -31,4 +31,5 @@ Domain User|Use Ansible to add a new Windows domain user.|
 
 # Network Diagram
 
+![image](https://github.com/user-attachments/assets/f8f6ff25-69a8-4e11-abcf-34fcf8c5d055)
 
