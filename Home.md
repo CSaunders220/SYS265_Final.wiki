@@ -14,7 +14,7 @@ Below are the links to all three milestone testing videos. These videos aim to s
 
 Requirement | Description | Test
 |--|--|--|
-Redundant AD infrastructure|Create a redundant, 2 controller Active Directory that can support DNS and Logins when one of the two are offline|
+Redundant AD infrastructure|Create a redundant, 2 controller Active Directory that can support DNS and Logins when one of the two are offline|[1](https://github.com/CSaunders220/SYS265_Final/wiki/Test-1)
 DHCP|Provide redundant DHCP services throughout the entire LAN|
 Ansible Interactive|Be able to use MGMT2 as an Ansible controller that can run commands on all machines except W1 and W2|
 Util and Ansible Deploy|Be able to deploy an application that has not been covered in class to Util using an Ansible playbook|
