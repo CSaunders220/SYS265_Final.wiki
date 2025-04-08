@@ -1,12 +1,12 @@
 # [Home](https://github.com/CSaunders220/SYS265_Final/wiki)
 
 # Build Documentations
-* FW1
+* [FW](https://github.com/CSaunders220/SYS265_Final/wiki/FW)
 * Docker
 * DHCP1
 * DHCP2
-* DC1
-* DC2
+* [DC1](https://github.com/CSaunders220/SYS265_Final/wiki/DC1)
+* [DC2](https://github.com/CSaunders220/SYS265_Final/wiki/DC2)
 * MGMT1
 * W1,W2
 * MGMT2
