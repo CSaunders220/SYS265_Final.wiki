@@ -4,5 +4,7 @@
 * IP: 172.16.1.16
 - Hostname: Mgmt-2.caw.local
 
-###Congigure AD
-* Connected to LAN
+### Install Services
+- Install the following tools:
+    - Ansible
+
