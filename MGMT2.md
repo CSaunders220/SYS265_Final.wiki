@@ -20,29 +20,29 @@ Ansible Installation
 
 # Directory Structure
 
-bashmkdir -p ~/ansible/{inventory,playbooks,roles,group_vars,host_vars,templates}
-Inventory Configuration
+> mkdir -p ~/ansible/{inventory,playbooks,roles,group_vars,host_vars,templates}
+> Inventory Configuration
 
-cat << EOF > ~/ansible/inventory/hosts
-[domain_controllers]
-dc1-caw.caw.local ansible_host=172.16.1.12
-dc2-caw.caw.local ansible_host=172.16.1.13
+> cat << EOF > ~/ansible/inventory/hosts
+> [domain_controllers]
+> dc1-caw.caw.local ansible_host=172.16.1.12
+> dc2-caw.caw.local ansible_host=172.16.1.13
 
-[dhcp_servers]
-dhcp1 ansible_host=172.16.1.10
-dhcp2 ansible_host=172.16.1.11
+> [dhcp_servers]
+> dhcp1 ansible_host=172.16.1.10
+> dhcp2 ansible_host=172.16.1.11
 
-[dfs_servers]
-dfs1 ansible_host=172.16.1.17
-dfs2 ansible_host=172.16.1.18
+> [dfs_servers]
+> dfs1 ansible_host=172.16.1.17
+> dfs2 ansible_host=172.16.1.18
 
-[management]
-mgmt1 ansible_host=172.16.1.14
+> [management]
+> mgmt1 ansible_host=172.16.1.14
 
-[linux_servers]
-util ansible_host=172.16.1.15
-docker ansible_host=172.16.1.5
-EOF
+> [linux_servers]
+> util ansible_host=172.16.1.15
+> docker ansible_host=172.16.1.5
+> EOF
 
 ### Next Steps
 
