@@ -1,6 +1,4 @@
-# DC1 Build Documention
-
-## Milestone 1
+# Milestone 1
 
 ### Network Config
 - IP: 172.16.1.12
