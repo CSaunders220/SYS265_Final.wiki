@@ -1,5 +1,5 @@
-MGMT1
-* Connected to LAN
+# Configurations
+
 * IP: 172.16.1.14
 * Added both Domain Controllers to server manager
 * Added both DHCP servers to Server Manager
