@@ -9,4 +9,3 @@
 2. Assign WAN and LAN to interfaces
 3. Assign IP addresses to WAN and LAN
 4. Finish through web interface
-
