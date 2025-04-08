@@ -8,3 +8,6 @@
 * Installed remote management tools for AD-DS, DNS, File Services
 
 # Milestone 2
+
+edited all the windows boxes
+removed firewall from W1
