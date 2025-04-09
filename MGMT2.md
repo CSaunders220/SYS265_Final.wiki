@@ -10,8 +10,7 @@
 - **Secondary Role:** Domain-joined management server
 
 ### Installation
-Ansible Installation
-
+#### Ansible Installation
 ***
 * sudo apt update && sudo apt upgrade -y
 * sudo apt install -y software-properties-common
@@ -21,41 +20,63 @@ Ansible Installation
 ***
 
 
-# Directory Structure
+### Directory Structure
+```bash
+mkdir -p ~/ansible/{inventory,playbooks,roles,group_vars,host_vars,templates}
+cat << EOF > ~/ansible/inventory/hosts
+[domain_controllers]
+dc1-caw.caw.local ansible_host=172.16.1.12
+dc2-caw.caw.local ansible_host=172.16.1.13
+[dhcp_servers]
+dhcp1 ansible_host=172.16.1.10
+dhcp2 ansible_host=172.16.1.11
+[dfs_servers]
+dfs1 ansible_host=172.16.1.17
+dfs2 ansible_host=172.16.1.18
+[management]
+mgmt1 ansible_host=172.16.1.14
+[linux_servers]
+util ansible_host=172.16.1.15
+docker ansible_host=172.16.1.5
+EOF
 
-> mkdir -p ~/ansible/{inventory,playbooks,roles,group_vars,host_vars,templates}
-> Inventory Configuration
+Ansible Configuration
 
-> cat << EOF > ~/ansible/inventory/hosts
-> [domain_controllers]
-> dc1-caw.caw.local ansible_host=172.16.1.12
-> dc2-caw.caw.local ansible_host=172.16.1.13
+# Create or edit ansible.cfg
+cat << EOF > ~/ansible/ansible.cfg
+[defaults]
+inventory = ~/ansible/inventory/hosts
+remote_user = ansible
+host_key_checking = False
+deprecation_warnings = False
 
-> [dhcp_servers]
-> dhcp1 ansible_host=172.16.1.10
-> dhcp2 ansible_host=172.16.1.11
+[privilege_escalation]
+become = False
+become_method = sudo
+become_user = root
+become_ask_pass = False
+EOF
 
-> [dfs_servers]
-> dfs1 ansible_host=172.16.1.17
-> dfs2 ansible_host=172.16.1.18
+Update the inventory file to include WinRM connection parameters for Windows hosts:
+[domain_controllers]
+dc1-caw.caw.local ansible_host=172.16.1.12 ansible_connection=winrm ansible_winrm_transport=ntlm ansible_port=5985 ansible_winrm_server_cert_validation=ignore
+dc2-caw.caw.local ansible_host=172.16.1.13 ansible_connection=winrm ansible_winrm_transport=ntlm ansible_port=5985 ansible_winrm_server_cert_validation=ignore
 
-> [management]
-> mgmt1 ansible_host=172.16.1.14
+Install necessary Python packages for WinRM connectivity:
+sudo apt-get install python3-pip
+pip3 install pywinrm
 
-> [linux_servers]
-> util ansible_host=172.16.1.15
-> docker ansible_host=172.16.1.5
-> EOF
+Test connectivity to Windows hosts using:
+ansible domain_controllers -i inventory.txt -m win_ping --ask-pass
 
-### Next Steps
+Next Steps
+Planned Configuration:
 
-Planned Configuration
-The following configurations will be implemented next:
-
-Custom Ansible configuration file
-SSH key generation for password-less authentication
+SSH key generation for password-less authentication to Linux hosts
 Test playbook creation and execution
 Redundant DHCP server implementation with failover
 Domain integration for Linux servers
+Automated Windows configurations via Ansible
 
 These steps will complete the Ansible implementation for Milestone 2, enabling centralized configuration management and automating key infrastructure services.
+
