@@ -55,4 +55,4 @@ Below are screenshots from both of the workstation's control panel showing the d
 
 The link to the publcally shared google drive file for the video submission can be found below:
 
-[Milestone 1 Submission Recording](https://drive.google.com/file/d/1cUB6qBCxgbPSsmU-w2nvfxjU3lYeA1Dg/view?usp=sharing)
+[Milestone 1 Recorded Submission](https://drive.google.com/file/d/1sHazMhyqHjm5xraqYQNhAxrkFQzc2Jn-/view?usp=sharing)
