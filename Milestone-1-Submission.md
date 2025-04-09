@@ -35,7 +35,7 @@ The following screenshots and section are the proof of routing from the machines
 
 ![{6C4CD4C7-7F44-48CB-9DA0-28129A4D6C8A}](https://github.com/user-attachments/assets/2f2fe58c-6a2a-4dc0-bcd8-3178d26b0339)
 
-# Wks1 and Wks2 are domain joined
+# Workstation 1 and 2 are Domain Joined
 
 Below are screenshots from both of the workstation's control panel showing the domain, workgroup, and hostname for both of the workstations. Both are joined to "caw.local" which is our groups domain name. 
 
