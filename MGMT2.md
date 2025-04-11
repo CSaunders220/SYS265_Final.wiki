@@ -20,6 +20,37 @@
 ***
 
 ### Configuration
+#### Inventory
+Below is our inventory.txt
+```ini
+[domain_controller]
+dc1-caw
+dc2-caw
+
+[dhcp_servers]
+dhcp1-caw
+dhcp2-caw
+
+[dfs_servers]
+dfs1-caw
+dfs2-caw
+
+[management]
+mgmt1-caw
+
+[linux_servers]
+util-caw
+docker-caw
+
+[windows:children]
+domain_controller
+dfs_servers
+management
+
+[linux:children]
+dhcp_servers
+linux_servers
+```
 #### Linux Targets
 1. Create ssh keys on anisble
 * ```ssh-keygen -t rsa -b 4096```
@@ -35,3 +66,6 @@ ssh-copy-id deployer@dhcp2-caw
 ssh-copy-id deployer@docker-caw
 ssh-copy-id deployer@util-caw
 ```
+
+#### Windows Targets
+
