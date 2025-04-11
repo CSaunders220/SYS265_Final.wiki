@@ -36,12 +36,16 @@ subnet 172.16.1.0 netmask 255.255.255.0 {
 
 ### Configure Deployer Account
 1. Create Deployer Account
-* `adduser deployer`
+```
+adduser deployer
+```
 2. Give sudo Permissions
-* `usermod -aG wheel deployer`
+```
+usermod -aG wheel deployer
+```
 3. Test Permissions
 ```bash
 su - deployer 
-sudo su`
+sudo su
 # If able to go back to root everything is set
-``
+```
