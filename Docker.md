@@ -7,7 +7,7 @@
 ### Configure AD
 * Connected to LAN
 
-### Configure Deployer Account
+### Configure Ansible
 1. Create Deployer Account
 ```
 adduser deployer
