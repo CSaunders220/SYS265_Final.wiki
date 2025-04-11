@@ -34,7 +34,7 @@ subnet 172.16.1.0 netmask 255.255.255.0 {
 ```
 6. Start DHCP Service
 
-### Configure Deployer Account
+### Configure Ansible
 1. Create Deployer Account
 ```
 adduser deployer
@@ -48,4 +48,10 @@ usermod -aG wheel deployer
 su - deployer 
 sudo su
 # If able to go back to root everything is set
+```
+4. Install Python
+```bash
+sudo dnf install epel-release # the python version needed for ansible is in this
+sudo dnf install python3.9 # Installs python3.9 and all dependencies
+python3 --version # Should return Python 3.9 or higher
 ```
