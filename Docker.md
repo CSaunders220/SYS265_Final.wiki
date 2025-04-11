@@ -14,7 +14,7 @@ adduser deployer
 ```
 2. Give sudo Permissions
 ```
-usermod -aG wheel deployer
+usermod -aG sudo deployer
 ```
 3. Test Permissions
 ```bash
