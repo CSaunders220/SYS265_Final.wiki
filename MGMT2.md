@@ -23,7 +23,7 @@
 #### Linux Targets
 1. Create ssh keys on anisble
 * ```ssh-keygen -t rsa -b 4096```
-2. Create `deployer` accounts on target
+2. Configure Ansible Targets
 * [DCHP1](https://github.com/CSaunders220/SYS265_Final/wiki/DHCP1#configure-deployer-account)
 * [DHCP2](https://github.com/CSaunders220/SYS265_Final/wiki/DHCP2#configure-deployer-account)
 * [Docker](https://github.com/CSaunders220/SYS265_Final/wiki/Docker#configure-deployer-account) 
