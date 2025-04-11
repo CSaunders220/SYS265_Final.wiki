@@ -24,10 +24,10 @@
 1. Create ssh keys on anisble
 * ```ssh-keygen -t rsa -b 4096```
 2. Configure Ansible Targets
-* [DCHP1](https://github.com/CSaunders220/SYS265_Final/wiki/DHCP1#configure-deployer-account)
-* [DHCP2](https://github.com/CSaunders220/SYS265_Final/wiki/DHCP2#configure-deployer-account)
-* [Docker](https://github.com/CSaunders220/SYS265_Final/wiki/Docker#configure-deployer-account) 
-* [Util](https://github.com/CSaunders220/SYS265_Final/wiki/Util#configure-deployer-account)
+* [DCHP1 Ansible Config](https://github.com/CSaunders220/SYS265_Final/wiki/DHCP1#configure-ansible)
+* [DHCP2 Ansible Config](https://github.com/CSaunders220/SYS265_Final/wiki/DHCP2#configure-ansible)
+* [Docker Ansible Config](https://github.com/CSaunders220/SYS265_Final/wiki/Docker#configure-ansible) 
+* [Util Ansible Config](https://github.com/CSaunders220/SYS265_Final/wiki/Util#configure-ansible)
 3. Copy key to deployer accounts
 ```bash
 ssh-copy-id deployer@dhcp1-caw
