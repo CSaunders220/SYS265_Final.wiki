@@ -6,7 +6,7 @@
 
 Below are the links to all three milestone testing videos. These videos aim to show proof of the configurations made during each phase of the project outlined through the milestones. 
 
-* Link 1
+* [Milestone 1 Recorded Submission](https://drive.google.com/file/d/1sHazMhyqHjm5xraqYQNhAxrkFQzc2Jn-/view?usp=sharing)
 * Link 2
 * Link 3
 
