@@ -17,5 +17,5 @@ The network diagram for our environment can also be seen below
 
 # DHCP
 
-# Recorded Submission
+# Recording
 
