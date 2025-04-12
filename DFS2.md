@@ -2,7 +2,7 @@
 
 ### Network Config
 - IP: 172.16.1.18
-- Dfs-1.caw.local
+- dfs2-caw.caw.local
 
 ### Configure AD
 * Connected to LAN
