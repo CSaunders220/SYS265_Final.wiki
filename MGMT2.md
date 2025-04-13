@@ -70,11 +70,11 @@ ssh-copy-id deployer@util-caw
 #### Windows Targets
 1. [Create Ansible Domain User](https://github.com/CSaunders220/SYS265_Final/wiki/MGMT1#create-domain-account)
 2. Install and Configure OpenSSH
-* [MGMT1 Configure SSH](https://github.com/CSaunders220/SYS265_Final/wiki/MGMT1#installing-ssh)
-* [DC1 Install SSH](https://github.com/CSaunders220/SYS265_Final/wiki/DC1#installing-ssh)
-* [DC2 Install SSH](https://github.com/CSaunders220/SYS265_Final/wiki/DC2#installing-ssh)
-* [DFS1 Install SSH](https://github.com/CSaunders220/SYS265_Final/wiki/DFS1#installing-ssh)
-* [DFS2 Install SSH](https://github.com/CSaunders220/SYS265_Final/wiki/DFS2#installing-ssh)
+* [MGMT1](https://github.com/CSaunders220/SYS265_Final/wiki/MGMT1#installing-ssh)
+* [DC1](https://github.com/CSaunders220/SYS265_Final/wiki/DC1#installing-ssh)
+* [DC2](https://github.com/CSaunders220/SYS265_Final/wiki/DC2#installing-ssh)
+* [DFS1](https://github.com/CSaunders220/SYS265_Final/wiki/DFS1#installing-ssh)
+* [DFS2](https://github.com/CSaunders220/SYS265_Final/wiki/DFS2#installing-ssh)
 3. Assign Windows Variables
 ```ini
 # File: ~/ansible/group_vars/windows
