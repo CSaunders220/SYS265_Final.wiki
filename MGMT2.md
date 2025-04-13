@@ -68,4 +68,22 @@ ssh-copy-id deployer@util-caw
 ```
 
 #### Windows Targets
+1. [Create Ansible Domain User](https://github.com/CSaunders220/SYS265_Final/wiki/MGMT1#create-domain-account)
+2. Install and Configure OpenSSH
+* [MGMT1 Configure SSH](https://github.com/CSaunders220/SYS265_Final/wiki/MGMT1#installing-ssh)
+* [DC1 Install SSH]
+* [DC2 Install SSH]
+* [DFS1 Install SSH]
+* [DFS2 Install SSH]
+3. Assign Windows Variables
+```ini
+# File: ~/ansible/group_vars/windows
+ansible_connection: ssh # Use SSH instead of WinRM
+ansible_shell_type: powershell # Use powershell
+ansible_user: CAW\\deployer # Use deployer domain account
+```
+4. Test Windows Boxes
+`ansible windows -m win_ping --ask-pass`
+
+
 
