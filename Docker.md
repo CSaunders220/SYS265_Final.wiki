@@ -7,6 +7,15 @@
 ### Configure AD
 * Connected to LAN
 
+### Installing Docker
+1. Install using apt
+```bash
+sudo apt update
+sudo apt install docker.io docker-compose
+```
+2. Check <br>
+`docker --version`
+
 ### Configure Ansible
 1. Create Deployer Account
 ```
@@ -22,3 +31,5 @@ su - deployer
 sudo su
 # If able to go back to root everything is set
 ```
+
+### Deploying Joomla
