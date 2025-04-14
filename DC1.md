@@ -1,18 +1,19 @@
-# Milestone 1
+# Configurations
 
-### Network Config
-- IP: 172.16.1.12
-- Hostname: dc1-caw.caw.local
+### Networking
+- IP: 172.16.1.12 (static)
+- Hostname: dc1-caw
 
-### Configure AD
+### Services
+
 - Installed AD-DS as Primary Domain Controller
+```
+Add-WindowsFeature -name AD-Domain-Services -IncludeManagementTools
+Install-ADDSForest -DomainName caw.local -InstallDNS
+```
+- Domain Joined (through the creation process)
 
-
-- Domain Joined
-
-
-
-### Installing SSH
+### Installing SSH for Ansible
 1. Install Using PowerShell
 ```powershell
 # Install OpenSSH Server
