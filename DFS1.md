@@ -4,11 +4,12 @@
 - IP: 172.16.1.17
 - Hostname: Dfs-1.caw.local
 
-### Configurations
+### Basic Configurations
 * Domain Joined
 * Connected to LAN
 * Changed hostname (sconfig) to dfs1-caw
-* 
+
+### DFS Service
 
 ### Installing SSH
 1. Install Using PowerShell
