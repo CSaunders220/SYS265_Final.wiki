@@ -14,7 +14,7 @@ sudo apt update
 sudo apt install docker.io docker-compose
 ```
 2. Check <br>
-`docker --version`
+```docker --version```
 
 ### Configure Ansible
 1. Create Deployer Account
