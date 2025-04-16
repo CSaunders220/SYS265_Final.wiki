@@ -11,6 +11,14 @@ Installed AD-DS as a Secondary Domain Controller
 DNS Records repopulate and mirror DC1
 Domain Joined
 
+### DNS Configurations
+
+- Created a forward lookup zone called "caw.local"
+  - Enabled zone transfers with all other domain controllers on the LAN
+  - Added dc2 to the list of known name servrs for the domain for the caw.local zone
+- Created a reverse lookup zone for 1.16.172
+  - Enabled zone transfers with all other domain controllers on the LAN
+  - Added dc2 to the list of known name servrs for the domain for the caw.local zone
 
 ### Installing SSH
 1. Install Using PowerShell
