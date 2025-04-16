@@ -19,3 +19,4 @@ The network diagram for our environment can also be seen below
 
 # Recording
 
+[Milestone 2 Recorded Submission Video](https://drive.google.com/file/d/1VJgzEtUnXTzWd3RcCAUumaEsUXwpFl37/view?usp=sharing)
