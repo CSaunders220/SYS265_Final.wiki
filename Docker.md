@@ -2,7 +2,7 @@
 
 ### Network Config
 * IP: 172.16.1.5
--Hostname: Docker-1.caw.local
+* Hostname: Docker-1.caw.local
 
 ### Configure AD
 * Connected to LAN
@@ -33,5 +33,3 @@ su - deployer
 sudo su
 # If able to go back to root everything is set
 ```
-
-### Deploying Joomla
