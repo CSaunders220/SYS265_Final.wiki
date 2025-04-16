@@ -6,7 +6,7 @@
 * Hostname: dhcp1-caw.caw.local
 
 ### Install & Configure DHCP
-Install the DHCP Server `dnf install dhcp-server`
+1. Install the DHCP Server `dnf install dhcp-server` <br>
 2. Open the configuration file at `/etc/dhcp/dhcpd.conf`
 3. Inside the configuration file, add a failover peer
 ```bash
