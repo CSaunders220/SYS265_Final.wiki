@@ -51,6 +51,8 @@ management
 dhcp_servers
 linux_servers
 ```
+#### Ansible Config
+
 #### Linux Targets
 1. Create ssh keys on anisble
 * ```ssh-keygen -t rsa -b 4096```
