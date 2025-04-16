@@ -2,14 +2,14 @@
 
 ### Network Config
 * IP: 172.16.1.10
-* Hostname: Dhcp-1.caw.local
+* Gateway: 172.16.1.2
+* Hostname: dhcp1-caw.caw.local
 
-### Configure DHCP
-1. Use nmtui to assign IP address, gateway, DNS, and hostname.
-2. Install the DHCP Server `dnf install dhcp-server`
-3. Open the configuration file at `/etc/dhcp/dhcpd.conf`
-4. Inside the configuration file, add a failover peer
-```dhcp.conf
+### Install & Configure DHCP
+Install the DHCP Server `dnf install dhcp-server`
+2. Open the configuration file at `/etc/dhcp/dhcpd.conf`
+3. Inside the configuration file, add a failover peer
+```bash
 failover peer `caw-failover` {
     primary;
     address 172.16.1.10;
@@ -22,7 +22,7 @@ failover peer `caw-failover` {
 }
 ```
 5. Now add the subnet configuration
-```
+```bash
 subnet 172.16.1.0 netmask 255.255.255.0 {
    option routers 172.16.1.2;
    option subnet-mask 255.255.255.0;
@@ -31,8 +31,10 @@ subnet 172.16.1.0 netmask 255.255.255.0 {
    pool {
        failover peer "caw-failover";
        range 172.16.1.100 172.16.1.150;
+}
 ```
-6. Start DHCP Service
+6. After changing **configurations** of a **service** you must **restart the service**.
+
 
 ### Configure Ansible
 1. Create Deployer Account
