@@ -15,11 +15,11 @@ Below are the links to all three milestone testing videos. These videos aim to s
 Requirement | Description | Test
 |--|--|--|
 Redundant AD infrastructure|Create a redundant, 2 controller Active Directory that can support DNS and Logins when one of the two are offline|[1](https://github.com/CSaunders220/SYS265_Final/wiki/Test-1)
-DHCP|Provide redundant DHCP services throughout the entire LAN|
-Ansible Interactive|Be able to use MGMT2 as an Ansible controller that can run commands on all machines except W1 and W2|
-Util and Ansible Deploy|Be able to deploy an application that has not been covered in class to Util using an Ansible playbook|
-AD Infrastructure|All Windows machines and one Linux machine are domain joined|
-Group Sudo|Create a security group called LinuxAdmins and all users should be able to use sudo|
+DHCP|Provide redundant DHCP services throughout the entire LAN|[2](https://github.com/CSaunders220/SYS265_Final/wiki/Test-2)
+Ansible Interactive|Be able to use MGMT2 as an Ansible controller that can run commands on all machines except W1 and W2|[3](https://github.com/CSaunders220/SYS265_Final/wiki/Test-3)
+Util and Ansible Deploy|Be able to deploy an application that has not been covered in class to Util using an Ansible playbook|[4](https://github.com/CSaunders220/SYS265_Final/wiki/Test-4)
+AD Infrastructure|All Windows machines and one Linux machine are domain joined|[5](https://github.com/CSaunders220/SYS265_Final/wiki/Test-5)
+Group Sudo|Create a security group called LinuxAdmins and all users should be able to use sudo|[6](https://github.com/CSaunders220/SYS265_Final/wiki/Test-6)
 Docker Wiki|Install docker and a wiki on docker|
 GPO Wallpaper|Create a Domain Group Policy that applies corporate wallpaper to W1 + W2 + MGMT1|
 Remote Group Policy|Create a Domain Group Policy that allows W1 + W2 to remote desktop between one another|
