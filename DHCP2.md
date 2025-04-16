@@ -2,7 +2,7 @@
 
 ## Network Config
 - IP: 172.16.1.11
-- Hostname: dhcp2-caw.caw.local
+- Hostname: dhcp2-caw
 
 ### Install & Configure DHCP
 1. Install DHCP Server
