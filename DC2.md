@@ -16,10 +16,13 @@
 
 - Created a forward lookup zone called "caw.local"
   - Enabled zone transfers with all other domain controllers on the LAN
-  - Added dc2 to the list of known name servrs for the domain for the caw.local zone
+  - Added dc1 to the list of known name servrs for the domain for the caw.local zone
 - Created a reverse lookup zone for 1.16.172
   - Enabled zone transfers with all other domain controllers on the LAN
-  - Added dc2 to the list of known name servrs for the domain for the caw.local zone
+  - Added dc1 to the list of known name servrs for the domain for the caw.local zone
+
+- Verified the replication of DNS records by creating a test record for a non-existent machine on DC1 and checking if it replicated to DC2
+- Did the same test in reverse to verify dual direction zone transfers.
 
 ### Installing SSH
 1. Install Using PowerShell
