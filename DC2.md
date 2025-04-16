@@ -8,11 +8,11 @@
 
 ## Installation
 
-Installed AD-DS as a Secondary Domain Controller
+Installed AD-DS as a Secondary Domain Controller<br>
 
-DNS Records repopulate and mirror DC1
+DNS Records repopulate and mirror DC1<br>
 
-Domain Joined
+Domain Joined<br>
 
 
 ### DNS Configurations
