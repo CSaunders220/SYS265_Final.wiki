@@ -1,12 +1,12 @@
 # Milestone 1
 
-## Network Configuration
+### Network Configuration
  - IP: 172.16.1.13
  - Hostname: dc2-caw.caw.local
  - Domain: caw.local
 
 
-## Installation
+### Installation
 
 - Installed AD-DS as a Secondary Domain Controller<br>
 - DNS Records repopulate and mirror DC1<br>
