@@ -1,4 +1,3 @@
-# Milestone 1
 
 ### Network Configuration
  - IP: 172.16.1.13
