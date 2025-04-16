@@ -6,9 +6,9 @@
 * Hostname: dhcp1-caw.caw.local
 
 ### Install & Configure DHCP
-1. Install the DHCP Server `dnf install dhcp-server` <br>
+1. Install the DHCP Server `dnf install dhcp-server`
 2. Open the configuration file at `/etc/dhcp/dhcpd.conf`
-3. Inside the configuration file, add a failover peer
+3. Add Failover Peer
 ```bash
 failover peer `caw-failover` {
     primary;
@@ -21,7 +21,7 @@ failover peer `caw-failover` {
     load balance max seconds 3;
 }
 ```
-5. Now add the subnet configuration
+5. Add Subnet Pool
 ```bash
 subnet 172.16.1.0 netmask 255.255.255.0 {
    option routers 172.16.1.2;
