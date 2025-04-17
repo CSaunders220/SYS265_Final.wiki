@@ -46,7 +46,8 @@ caw-adm@ubuntu:~/ansible$ ansible windows -m win_ping --ask-pass
 
 **Overview**
 Our Util server (util-caw) has been successfully joined to the Windows Active Directory domain (caw.local). This integration enables centralized user management and authentication, allowing domain users to access the Linux server with their domain credentials.
-Environment Details
+
+**Environment Details**
 
 Server Name: util-caw
 
@@ -56,12 +57,12 @@ Kernel: 4.18.0-372.9.1.el8.x86_64
 
 Domain: caw.local (Active Directory)
 
-Domain Join Status
+**Domain Join Status**
 As demonstrated in our video, the server has been successfully joined to the domain:
 
 ![image](https://github.com/user-attachments/assets/4b0cc2a9-f626-4f91-abc9-1eb343f6d4f5)
 
-User Authentication
+**User Authentication**
 As shown in our video, domain users can now log in using their domain credentials with the format username@caw.local. The successful login of user chris.saunders-adm@caw.local demonstrates that:
 
 Domain authentication is working properly
@@ -108,7 +109,7 @@ Default Gateway: 172.16.1.2
 DNS Servers: 172.16.1.12, 172.16.1.15
 
 
-Primary Server Failure Simulation
+**Primary Server Failure Simulation**
 
 When attempting to ping dhcp1-caw.caw.local (172.16.1.10), responses show "Destination host unreachable"
 This indicates the primary DHCP server is unavailable
@@ -121,7 +122,7 @@ Client releases IP address: ipconfig /release
 Client requests new IP address: ipconfig /renew
 
 
-Failover Success Verification
+**Failover Success Verification**
 
 Client receives the same IP address (172.16.1.125)
 
