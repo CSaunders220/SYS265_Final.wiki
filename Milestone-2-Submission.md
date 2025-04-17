@@ -49,8 +49,11 @@ Our Util server (util-caw) has been successfully joined to the Windows Active Di
 Environment Details
 
 Server Name: util-caw
+
 Operating System: Rocky Linux 8.10 (Green Obsidian)
+
 Kernel: 4.18.0-372.9.1.el8.x86_64
+
 Domain: caw.local (Active Directory)
 
 Domain Join Status
@@ -77,13 +80,17 @@ This ensures continuous IP addressing services even if one DHCP server becomes u
 **Primary DHCP Server (dhcp1-caw)**
 
 IP Address: 172.16.1.10
+
 Role: Primary DHCP server
+
 DHCP Service: isc-dhcp-server
 
 **Secondary DHCP Server (dhcp2-caw)**
 
 IP Address: 172.16.1.11
+
 Role: Failover DHCP server
+
 DHCP Service: isc-dhcp-server
 
 **Failover Verification**
@@ -95,7 +102,9 @@ Windows client receives IP address (172.16.1.125) from primary DHCP server (172.
 Client shows proper network configuration:
 
 Subnet: 255.255.255.0
+
 Default Gateway: 172.16.1.2
+
 DNS Servers: 172.16.1.12, 172.16.1.15
 
 
@@ -115,8 +124,11 @@ Client requests new IP address: ipconfig /renew
 Failover Success Verification
 
 Client receives the same IP address (172.16.1.125)
+
 DHCP Server field now shows 172.16.1.11 (secondary server)
+
 DNS Server configuration updated to 172.16.1.12, 172.16.1.13
+
 New lease obtained with extended expiration time (Thursday, April 17, 2025 2:35:27 AM)
 
 
