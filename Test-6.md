@@ -16,7 +16,7 @@
 <ol>
 <li>SSH to Util using the AD account in the linux-admins group:</li>
 </ol>
-<pre><code class="language-bash">ssh linuxadmin@caw.local@util
+<pre><code class="language-bash">ssh @util
 </code></pre>
 <ol start="2">
 <li>Verify sudo access:</li>
