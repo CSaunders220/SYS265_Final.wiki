@@ -10,7 +10,7 @@
 
 ### Configure DFS
 
-<p>Once domain joined, the machine could be managed through MGMT1-CAW so server manager on that machine was used from this point on for all configurations. the steps taken for creating and configuring the DFS Service can be shown below:
+<p>Once domain joined, the machine could be managed through MGMT1-CAW so server manager on that machine was used from this point on for all configurations. the steps taken for creating and configuring the DFS Service can be shown below. You will note that they are the same steps taken for DFS1 because all DFS related configurations were done through the DFS Management tool through MGMT1-CAW:
 
 - Added the DFS Namespace, DFS Replication, and File Server roles to the machine via MGMT1.
 - Logged onto the machine locally and created four file:
