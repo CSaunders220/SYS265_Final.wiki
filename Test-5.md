@@ -17,32 +17,19 @@
 <p>From DC1 or DC2, execute the following PowerShell command to list all computers in the domain:</p>
 <pre><code class="language-powershell">Get-ADComputer -Filter * | Select-Object Name,DNSHostName
 </code></pre>
-<p><strong>Expected Result:</strong> All systems (MGMT1, DFS1, DFS2, W1, W2, UTIL) should appear in the output list.</p>
-<p><strong>Evidence:</strong>
-[Insert screenshot of PowerShell output showing all systems in the domain]</p>
 <h3>2. Verify Windows Systems Domain Membership</h3>
 <p>On each Windows system, verify domain membership by running the following command:</p>
 <pre><code class="language-powershell">systeminfo | findstr /B /C:"Domain"
 </code></pre>
-<p><strong>Expected Results:</strong> Output should show "Domain: caw.local" for each system.</p>
-<p><strong>Evidence:</strong>
-[Insert screenshots or combined image showing domain verification for each Windows system]</p>
 <h3>3. Verify Linux System (Util) Domain Membership</h3>
 <p>On the Util system, verify domain membership by running:</p>
 <pre><code class="language-bash">sudo realm list
 </code></pre>
-<p><strong>Expected Result:</strong> Output should show "caw.local" with status "configured: kerberos-member"</p>
-<p><strong>Evidence:</strong>
-[Insert screenshot of realm list output showing Util joined to caw.local]</p>
 <h3>4. Functional Domain Test</h3>
 <p>Test domain functionality by logging into a workstation (W1 or W2) with domain credentials and running:</p>
 <pre><code class="language-powershell">whoami
 </code></pre>
-<p><strong>Expected Result:</strong> Output should show "caw\username"</p>
-<p><strong>Evidence:</strong>
-[Insert screenshot showing successful domain user login]</p>
 <h2>Test Results Summary</h2>
-
 
 ![image](https://github.com/user-attachments/assets/107f5e2d-c458-419d-b03a-d9109fe488e8)
 
