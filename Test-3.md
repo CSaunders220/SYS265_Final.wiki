@@ -1,5 +1,5 @@
 # Ansible Interactive
-The result of this test is meant to determine if commands can be run with Ansible on both windows and linux host
+The purpose of this test is meant to determine if commands can be run with Ansible on both windows and linux host
 ## Test Hosts
 1. Go to ansible directory
 2. Test Linux Hosts
