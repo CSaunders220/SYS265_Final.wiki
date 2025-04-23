@@ -2,7 +2,7 @@
 
 # Linux Local
 
-# Test 13: Use Ansible to Add a New Windows Domain User
+# Test 14: Use Ansible to Add a New Windows Domain User
 
 ## Objective
 Use Ansible to add a new Windows domain user to the Active Directory domain.
