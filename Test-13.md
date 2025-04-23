@@ -51,6 +51,7 @@ ansible-playbook /etc/ansible/linux/add_linux_user.yml --ask-become-pass
 
 ### Results
 The playbook successfully executed on the target Linux systems:
+![image](https://github.com/user-attachments/assets/5598f62d-3832-490a-9583-2faa6d26a36d)
 
 ![image](https://github.com/user-attachments/assets/d92c4e56-30ae-46e7-8457-d675d8561352)
 
