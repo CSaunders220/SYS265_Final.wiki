@@ -13,7 +13,7 @@ test W1 connection
 
 ![image](https://github.com/user-attachments/assets/88bf2c4e-95ea-4a7d-830a-a448166dfcc7)
 
-we shut down DC1 in VCenter, functionally taking it offline and making it unable to server as a DC or DNS server.
+We shut down DC1 in VCenter, functionally taking it offline and making it unable to server as a DC or DNS server.
 
 ![{E400DB7A-CA5A-4383-A3F8-F64348152E33}](https://github.com/user-attachments/assets/30e920e5-8d62-4628-b1f8-8ab6e6715a41)
 
