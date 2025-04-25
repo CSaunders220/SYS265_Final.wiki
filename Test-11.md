@@ -41,7 +41,6 @@ Connect to your Debian-based machines to verify the successful installation:
 ssh depoyer@docker-caw
 fortune
 ```
-
 When the command successfully runs and displays a random fortune message, this confirms the package was properly installed and is functioning correctly.
 
 ![image](https://github.com/user-attachments/assets/131aceeb-788a-4f24-85ed-ecbb28f72051)
