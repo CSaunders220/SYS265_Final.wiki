@@ -9,8 +9,8 @@
 # Build Documentations
 * [FW](https://github.com/CSaunders220/SYS265_Final/wiki/FW)
 * [Docker](https://github.com/CSaunders220/SYS265_Final/wiki/Docker)
-* [DHCP1](https://github.com/CSaunders220/SYS265_Final/wiki/DHCP1)
-* [DHCP2](https://github.com/CSaunders220/SYS265_Final/wiki/DHCP2)
+* [DHCP1](https://github.com/CSaunders220/SYS265_Final/wiki/DHCP1-%E2%80%90-Galen)
+* [DHCP2](https://github.com/CSaunders220/SYS265_Final/wiki/DHCP2-%E2%80%90-Galen)
 * [DC1](https://github.com/CSaunders220/SYS265_Final/wiki/DC1)
 * [DC2](https://github.com/CSaunders220/SYS265_Final/wiki/DC2)
 * [MGMT1](https://github.com/CSaunders220/SYS265_Final/wiki/MGMT1)
