@@ -4,25 +4,25 @@
 This playbook automatically installs the Fortune package on Debian-based systems while safely handling non-Debian machines in your inventory.
 
 ```yaml
-name: Install Fortune On Debian Machines
-hosts: linux
-become: yes
-tasks:
-  - name: Ensure Debian
-    ansible.builtin.setup:
-      filter: ansible_os_family
-    register: os_check
-  - name: Update Cache and Install Fortune
-    apt:
-      name: fortune
-      state: present
-      update_cache: yes
-      cache_valid_time: 3600
-    when: os_check.ansible_facts.ansible_os_family == "Debian"
-  - name: Display Error if not Debian
-    debug:
-      msg: Not Debian
-    when: os_check.ansible_facts.ansible_os_family == "RedHat"
+- name: Install Fortune On Debian Machines
+  hosts: linux
+  become: yes
+  tasks:
+    - name: Ensure Debian
+      ansible.builtin.setup:
+        filter: ansible_os_family
+      register: os_check
+    - name: Update Cache and Install Fortune
+      apt:
+        name: fortune
+        state: present
+        update_cache: yes
+        cache_valid_time: 3600
+      when: os_check.ansible_facts.ansible_os_family == "Debian"
+    - name: Display Error if not Debian
+      debug:
+        msg: Not Debian
+      when: os_check.ansible_facts.ansible_os_family == "RedHat"
 ```
 
 ## Using Playbook
