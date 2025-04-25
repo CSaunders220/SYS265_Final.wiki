@@ -8,7 +8,6 @@ Use Ansible to add a new local user to Linux systems.
 - **Target Systems**: 
   - util-caw (Linux server)
   - docker-caw (Linux server)
-  - dhcp1-caw (Linux server)
 
 ## Prerequisites
 - Working Ansible installation on mgmt2-caw
