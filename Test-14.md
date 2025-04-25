@@ -1,7 +1,3 @@
-# Domain User
-
-# Linux Local
-
 # Test 14: Use Ansible to Add a New Windows Domain User
 
 ## Objective
