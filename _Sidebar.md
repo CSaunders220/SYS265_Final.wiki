@@ -12,7 +12,7 @@
 * [DHCP1](https://github.com/CSaunders220/SYS265_Final/wiki/DHCP1-%E2%80%90-Galen)
 * [DHCP2](https://github.com/CSaunders220/SYS265_Final/wiki/DHCP2-%E2%80%90-Galen)
 * [DC1](https://github.com/CSaunders220/SYS265_Final/wiki/DC1-%E2%80%90-Chris)
-* [DC2](https://github.com/CSaunders220/SYS265_Final/wiki/DC2)
+* [DC2](https://github.com/CSaunders220/SYS265_Final/wiki/DC2-%E2%80%90-Chris)
 * [MGMT1](https://github.com/CSaunders220/SYS265_Final/wiki/MGMT1)
 * [MGMT2](https://github.com/CSaunders220/SYS265_Final/wiki/MGMT2)
 * [W1](https://github.com/CSaunders220/SYS265_Final/wiki/W1)
