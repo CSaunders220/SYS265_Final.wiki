@@ -19,7 +19,7 @@
 * [W2](https://github.com/CSaunders220/SYS265_Final/wiki/W2)
 * [DFS1](https://github.com/CSaunders220/SYS265_Final/wiki/DFS1-%E2%80%90-Chris)
 * [DFS2](https://github.com/CSaunders220/SYS265_Final/wiki/DFS2-%E2%80%90-Chris)
-* [Util](https://github.com/CSaunders220/SYS265_Final/wiki/Util)
+* [Util](https://github.com/CSaunders220/SYS265_Final/wiki/Util-%E2%80%90-Galen)
 
 # Testing
 * [Test 1](https://github.com/CSaunders220/SYS265_Final/wiki/Test-1)
