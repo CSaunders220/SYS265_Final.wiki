@@ -16,7 +16,7 @@
 * [MGMT1](https://github.com/CSaunders220/SYS265_Final/wiki/MGMT1-%E2%80%90-Chris)
 * [MGMT2](https://github.com/CSaunders220/SYS265_Final/wiki/MGMT2-%E2%80%90-Galen-&-CJ)
 * [W1](https://github.com/CSaunders220/SYS265_Final/wiki/W1-%E2%80%90-Chris-&-CJ)
-* [W2](https://github.com/CSaunders220/SYS265_Final/wiki/W2)
+* [W2](https://github.com/CSaunders220/SYS265_Final/wiki/W2-%E2%80%90-Chris-&-CJ)
 * [DFS1](https://github.com/CSaunders220/SYS265_Final/wiki/DFS1-%E2%80%90-Chris)
 * [DFS2](https://github.com/CSaunders220/SYS265_Final/wiki/DFS2-%E2%80%90-Chris)
 * [Util](https://github.com/CSaunders220/SYS265_Final/wiki/Util-%E2%80%90-Galen)
