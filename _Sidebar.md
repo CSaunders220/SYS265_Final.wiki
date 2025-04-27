@@ -7,7 +7,7 @@
 * [Milestone 3](https://github.com/CSaunders220/SYS265_Final/wiki/Milestone-3-Submission)
 
 # Build Documentations
-* [FW](https://github.com/CSaunders220/SYS265_Final/wiki/FW)
+* [FW](https://github.com/CSaunders220/SYS265_Final/wiki/FW-%E2%80%90-Galen)
 * [Docker](https://github.com/CSaunders220/SYS265_Final/wiki/Docker)
 * [DHCP1](https://github.com/CSaunders220/SYS265_Final/wiki/DHCP1-%E2%80%90-Galen)
 * [DHCP2](https://github.com/CSaunders220/SYS265_Final/wiki/DHCP2-%E2%80%90-Galen)
